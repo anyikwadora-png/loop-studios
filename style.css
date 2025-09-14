@@ -1,0 +1,424 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --White: hsl(0, 0%, 100%);
+    --Black: hsl(0, 0%, 0%);
+    --Grey200: hsl(0, 0%, 85%);
+}
+
+body {
+    font-family: "Alata", sans-serif;
+    font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+p,
+button {
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+}
+
+.header {
+    /* padding: 30px 100px; */
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    align-items: center;
+    /* color: var(--White);
+    background-image: url(images/desktop/image-hero.jpg);
+    background-repeat: repeat;
+    background-position: center;
+    background-blend-mode: multiply;
+    background-color: purple;   
+    background-size: cover; */
+    /* height: 70vh; */
+}
+#logo{
+    display: none;
+    cursor: pointer;
+}
+
+.firstSection {
+    padding: 30px 177px;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    color: var(--White);
+    background-image: url(images/desktop/image-hero.jpg);
+    background-repeat: repeat;
+    background-position: center;
+    background-blend-mode: multiply;
+    background-color: purple;
+    background-size: cover;
+    height: 85vh;
+}
+
+header a {
+    text-decoration: none;
+    color: var(--White);
+}
+
+header ul {
+    display: flex;
+    list-style-type: none;
+    gap: 35px;
+}
+
+.navcard{
+    background-color: var(--Black);
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    justify-content: space-between;
+    gap: 150px;
+    width: 100vw;
+    display: none;
+    height: 100vh;
+    position: fixed;
+    z-index: 1;
+}
+.navcard ul{
+    display: flex;
+    flex-direction:column ;
+    text-transform: uppercase;
+}
+.navcard div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.box {
+    display: flex;
+    justify-content: left;
+    top: -50px;
+    padding-top: 30px;
+    padding-bottom: 10px;
+    padding-left: 40px;
+    padding-right: 80px;
+    margin-top: 120px;
+    border: solid var(--Grey200) 2px;
+    width: 50%;
+    font-size: 4rem;
+    font-weight: 100;
+    color: var(--Grey200);
+}
+
+.hero_section {
+    padding: 135px 90px 80px 177px;
+    display: flex;
+   
+}
+
+.card {
+  
+    display:flex ;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    left: -100px;
+    bottom: -130px;
+    background-color: var(--White);
+    padding: 40px 0px 0px 40px;
+    width: 80%;
+}
+
+.show{
+    display: flex;
+}
+
+.card h2{
+    font-size: 2.8rem;
+}
+
+
+.card p {
+    padding-top: 10px;
+    font-size: 1.2rem;
+}
+
+.creations {
+    padding: 30px 177px;
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: space-between;
+    gap: 15px;
+    align-content: center;
+  
+}
+
+.creations a {
+    text-decoration: none;
+    color: var(--Black);
+}
+
+#button_creations {
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 2px solid var(--Black);
+}
+/* .pictures {
+    padding: 30px 177px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px ;
+    align-content: center;
+} */
+
+.one{
+    position: relative;
+}
+
+/* .one img {
+  width: 100%;
+  display: block;
+  border-radius:optional: adds neat corners */
+
+
+.one p {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  color: var(--White);
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+#h2_creations{
+    grid-column: span 3;
+}
+.child1{
+    background:url(./images/desktop/image-deep-earth.jpg) no-repeat center;
+    background-size: cover;
+     height: 600px; 
+    width: 100%;
+    /* display: block;
+    width: 100%; */
+}
+.child2{
+    background:url(./images/desktop/image-night-arcade.jpg) no-repeat center;
+    background-size: cover;
+     height: 600px; 
+    width: 100%;
+}
+.child3{
+    background:url(./images/desktop/image-soccer-team.jpg) no-repeat center;
+    background-size: cover;
+     height: 600px; 
+    width: 100%;
+}
+.child4{
+    background:url(./images/desktop/image-grid.jpg) no-repeat center;
+    background-size: cover;
+     height: 600px; 
+    width: 100%;
+}
+.child5{
+    background:url(./images/desktop/image-from-above.jpg) no-repeat center;
+    background-size: cover;
+     height: 600px; 
+    width: 100%;
+}
+.child6{
+    background:url(./images/desktop/image-pocket-borealis.jpg) no-repeat center;
+    background-size: cover;
+     height: 600px; 
+    width: 100%;
+}
+.child7{
+    background:url(./images/desktop/image-curiosity.jpg) no-repeat center;
+    background-size: cover;
+     height: 600px; 
+    width: 100%;
+}
+.child8{
+    background:url(./images/desktop/image-fisheye.jpg) no-repeat center;
+    background-size: cover;
+    height: 600px; 
+    width: 100%;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+
+.footer{
+    background-color:var(--Black);
+    padding: 30px 177px;
+    display: flex;
+    justify-content: space-between;
+}
+ .top{
+   padding-bottom: 10px;       
+ }
+ .last{
+    color: var(--Grey200);
+    padding-top: 10px;
+ }
+ .below a{
+  text-decoration: none;
+  color: var(--White);
+ }
+ .below ul{
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+    padding-top: 10px;
+ }
+
+
+@media(max-width:768px){
+  header ul{
+    display: none;
+  }
+ #logo{
+    display: flex;
+ }
+ .header{
+    justify-content: space-between;
+    display: flex;
+     width: 100%;
+ }
+ .firstSection{
+    padding: 20px ;
+    height: 90vh;
+    background-image: url(images/mobile/image-hero.jpg);
+ }
+
+.box{
+    width: 100%;
+    font-size: 2.9rem;
+    font-weight: bolder;
+    padding: 15px;
+   height: 30vh;
+}
+ .hero_section{
+    width: 100%;
+    flex-direction: column;
+    padding: 30px;
+    margin-top: 60px;  
+ }
+ .card{
+    padding: 20px ;
+    position:static;
+    width: 100%;
+ padding-bottom: 4px; 
+ }
+.card h2{
+    font-size: 2rem;
+}
+.card p{
+    font-size: 1.5rem;
+}
+.creations{
+    grid-template-columns: repeat(1,1fr);
+    /* width: 100%; */
+    padding: 20px;
+    text-align: center;
+}
+
+.top{
+    flex-direction: column;
+    width: 50%;
+    margin: auto;
+    margin-bottom: 15px;
+}
+.footer{
+    padding: 20px;
+    flex-direction: column;
+}
+.below ul{
+    flex-direction: column;
+    margin: auto;
+}
+.below{
+    text-align: center;
+}
+.brands{
+    display: flex;
+    text-align: center;
+     align-content: center;
+     justify-content: center;
+}
+.last{
+    display: flex;
+    text-align: center;
+    align-content: center;
+     justify-content: center;
+}
+.child1{
+   background: url(./images/mobile/image-deep-earth.jpg) no-repeat center;
+   background-size: cover; 
+  height: 150px;
+  width: 100%;
+}
+.child2{
+   background: url(./images/mobile/image-night-arcade.jpg) no-repeat center;
+   background-size: cover; 
+    height: 150px;
+  width: 100%; 
+}
+.child3{
+   background: url(./images/mobile/image-soccer-team.jpg) no-repeat center;
+   background-size: cover; 
+    height: 150px;
+  width: 100%; 
+}
+.child4{
+   background: url(./images/mobile/image-grid.jpg) no-repeat center;
+   background-size: cover;  
+    height: 150px;
+  width: 100%;
+}
+.child5{
+   background: url(./images/mobile/image-from-above.jpg) no-repeat center;
+   background-size: cover;  
+    height: 150px;
+  width: 100%;
+}
+.child6{
+   background: url(./images/mobile/image-pocket-borealis.jpg) no-repeat center;
+   background-size: cover; 
+    height: 150px;
+  width: 100%; 
+}
+.child7{
+   background: url(./images/mobile/image-curiosity.jpg) no-repeat center;
+   background-size: cover; 
+    height: 150px;
+  width: 100%; 
+}
+.child8{
+   background: url(./images/mobile/image-fisheye.jpg) no-repeat center;
+   background-size: cover; 
+    height: 150px;
+  width: 100%; 
+}
+#h2_creations{
+    grid-column: inherit;
+}
+
+#button_creations{
+    order: 1;
+    cursor: pointer;
+    margin: auto;
+    padding: 15px 50px;
+}
+}
